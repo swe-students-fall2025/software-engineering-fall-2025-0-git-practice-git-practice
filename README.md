@@ -11,3 +11,5 @@ What made me uncomfortable was the thought that one day I would have to be as in
 
 
 Still, even though I felt I had nowhere near the depth of knowledge required, my manager reassured me that I was doing great work for someone tackling completely new tech stacks. That gave me hope that, eventually, I’ll progress into a senior engineer.
+
+*Alexa Celis* I liked how the author of the article mentioned how soft skills, like empathy, emotional regulation, and self awareness are important to advance in one's career, not just one's technical prowess. 
