@@ -8,5 +8,4 @@ It’s a short piece about why it’s better to just ask your question directly 
 
 @xl4624: Another article similar to this is [no hello](https://nohello.net/en/), which is a website that serves essentially the same purpose (but maybe not really software related) as a resource you can share with people that aren't familiar with this. It's a good reminder to be considerate of other people's time and to be thoughtful in how you communicate. Being clear, concise, and efficient keeps conversations focused and avoids unnecessary back-and-forth.
 
-
 @xl3785: I think it's a really fun article, that applies to all situations/scenarios! Every now and then I get so grateful how the cs community's being ingeniously friendly, open-sourced, hospitable when it comes to solving strangers' problems!!
